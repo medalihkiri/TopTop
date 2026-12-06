@@ -4,12 +4,6 @@ Bilingual (**Arabic RTL / French LTR**) fragrance e-commerce storefront built wi
 
 **Live Demo:** https://top-top-delta.vercel.app
 
-![Desktop Preview](docs/screenshots/desktop.png)
-
-<p align="center">
-  <img src="docs/screenshots/mobile.png" alt="Mobile Preview" width="280" />
-</p>
-
 ## Features
 
 - **Bilingual RTL/LTR & Dark-First Theme**: Instant Arabic/French and dark/light switching
