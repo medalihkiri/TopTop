@@ -17,8 +17,8 @@ export const translations: Translations = {
   contact: { ar: "اتصل بنا", fr: "Contact" },
   heroSubtitle: { ar: "للـعطور", fr: "Parfums" },
   heroDesc: {
-    ar: "اكتشف جوهر الأناقة. عطور أصلية فاخرة مصممة لأصحاب الذوق الرفيع.",
-    fr: "Découvrez l'essence de l'élégance. Des parfums authentiques haut de gamme conçus pour les goûts raffinés.",
+    ar: "عطور أصلية مختارة.",
+    fr: "Parfums authentiques sélectionnés.",
   },
   exploreCollection: { ar: "تصفح المجموعة", fr: "Explorer la collection" },
   search: { ar: "بحث", fr: "Rechercher" },
@@ -53,15 +53,15 @@ export const translations: Translations = {
   noteOptional: { ar: "ملاحظة (اختياري)", fr: "Note (Optionnel)" },
   total: { ar: "المجموع", fr: "Total" },
   codMessage: {
-    ar: "الدفع نقداً عند الاستلام. لا حاجة لبطاقة ائتمان.",
-    fr: "Paiement à la livraison. Aucune carte de crédit requise.",
+    ar: "الدفع عند الاستلام.",
+    fr: "Paiement à la livraison.",
   },
   completeOrder: { ar: "تأكيد الطلب", fr: "Confirmer la commande" },
   processing: { ar: "جاري المعالجة...", fr: "Traitement en cours..." },
-  orderReceived: { ar: "تم استلام الطلب!", fr: "Commande Reçue !" },
+  orderReceived: { ar: "تم استلام الطلب", fr: "Commande reçue" },
   orderSuccessMsg: {
-    ar: "تم تسجيل طلبك بنجاح. سنتصل بك قريباً لتأكيد التفاصيل والتوصيل.",
-    fr: "Votre commande est enregistrée. Nous vous appellerons très bientôt pour confirmer les détails.",
+    ar: "تم تسجيل طلبك. سنتصل بك قريباً للتأكيد.",
+    fr: "Commande enregistrée. Appel de confirmation sous peu.",
   },
   orderSuccessPhoneLabel: {
     ar: "رقم الاتصال",

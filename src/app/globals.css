@@ -3,11 +3,11 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme inline {
-  --color-gold: #D4AF37;
-  --color-gold-light: #E8CC6E;
-  --color-gold-dark: #8C6A1A;
-  --color-black: #0B0B0B;
-  --color-white-warm: #F5F1E8;
+  --color-gold: #E85A2A;
+  --color-gold-light: #FF7849;
+  --color-gold-dark: #B8421B;
+  --color-black: #080808;
+  --color-white-warm: #EAE6E1;
   --font-sans-en: var(--font-inter);
   --font-serif-en: var(--font-playfair);
   --font-sans-ar: var(--font-cairo);
@@ -15,8 +15,8 @@
 }
 
 :root {
-  --background: #0B0B0B;
-  --foreground: #F5F1E8;
+  --background: #080808;
+  --foreground: #EAE6E1;
   --font-sans: var(--font-sans-ar);
   --font-serif: var(--font-serif-ar);
 }
@@ -55,7 +55,7 @@ h1, h2, h3, h4, h5, h6 {
 /* ─── Selection ────────────────────────────────── */
 
 ::selection {
-  background: rgba(212, 175, 55, 0.25);
+  background: rgba(232, 90, 42, 0.28);
   color: inherit;
 }
 
@@ -76,7 +76,7 @@ h1, h2, h3, h4, h5, h6 {
   background: transparent; 
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(212,175,55,0.25); 
+  background: rgba(232,90,42,0.3); 
   border-radius: 2px;
 }
 ::-webkit-scrollbar-thumb:hover {
